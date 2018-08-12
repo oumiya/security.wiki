@@ -42,6 +42,7 @@ Welcome to the security wiki!
 
 * [[各部屋のデザイン|Room]]
 * [[グラフィックデザイン|Graphics]]
+* [[キャラクターデザイン|Character]]
 
 ### 開発環境について
 
