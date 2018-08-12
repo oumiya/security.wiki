@@ -41,7 +41,12 @@ Welcome to the security wiki!
 ### 演出面について
 
 * [[各部屋のデザイン|Room]]
+* [[グラフィックデザイン|Graphics]]
 
 ### 開発環境について
 
 * [[開発環境|Environment]]
+
+### 参考
+
+* [Anima2Dでキャラクターアニメーションを作ろう！編](http://techblog.sega.jp/entry/2018/03/26/100000)
